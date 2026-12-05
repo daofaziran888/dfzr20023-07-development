@@ -51,6 +51,18 @@ export const MODULES: ModuleMeta[] = [
     metrics: ["鱼苗投放总数", "待确认鱼苗批次", "已确认鱼苗批次"],
   },
   {
+    key: "fry_entry",
+    name: "鱼苗入场核销",
+    entity: "苗种入场回执",
+    desc: "按检疫编号签发入场回执，养殖区凭点收单登记核销，处理检疫撤销与改配冲突。专用工作台见左侧导航。",
+    fields: ["回执编号", "检疫编号", "养殖区", "申请编号", "签发尾数", "已入场尾数", "回执状态", "状态说明"],
+    statuses: ["待检", "获准接收", "已入场", "待改配"],
+    actions: [],
+    hold: null,
+    actionTargets: {},
+    metrics: ["入场回执总数", "获准接收回执", "已入场回执", "待改配回执"],
+  },
+  {
     key: "harvest",
     name: "收获批次",
     entity: "收获批次",

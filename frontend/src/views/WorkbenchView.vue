@@ -6,6 +6,9 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <RouterLink v-if="meta.key === 'fry_batch'" class="btn primary" data-testid="goto-fry-entry" to="/fry_entry">
+          办理鱼苗入场核销
+        </RouterLink>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>

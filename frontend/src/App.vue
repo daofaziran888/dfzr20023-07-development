@@ -24,6 +24,7 @@ const navItems = [
   { label: "水质检测", path: "/water_test" },
   { label: "投喂记录", path: "/feed_log" },
   { label: "鱼苗投放", path: "/fry_batch" },
+  { label: "鱼苗入场核销", path: "/fry_entry" },
   { label: "收获批次", path: "/harvest" },
   { label: "设备维护", path: "/equip_maint" },
   { label: "疫病防治", path: "/disease_ctrl" },
